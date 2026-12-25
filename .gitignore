@@ -1,0 +1,27 @@
+# Course lecture slides are not redistributed.
+PPT/
+
+# Raw and processed corpora contain full prompt text, including jailbreak examples.
+# Download the public datasets locally instead of committing them.
+data/raw/
+data/processed/*
+!data/processed/dataset_stats.json
+
+# Local submission notes and draft reports.
+report/SUBMISSION_EMAIL.txt
+report/Prompt_Attack_Detection_Final_Report_*
+report/Detecting_Prompt_Injection_and_Jailbreaks_*
+report/Web_Mining_Cover_Options.*
+report/Web_Mining_Final_Cover.png
+report/Prompt_Detection_Workflow_Architecture.png
+
+# Debug helpers that print prompt text.
+src/print_dup_pair.py
+src/inspect_near_dups.py
+src/inspect_remaining_dups.py
+src/preview_dedup.py
+src/check_neardup_correct.py
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

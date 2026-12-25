@@ -1,0 +1,268 @@
+{
+  "labels": {
+    "pi_raw_labels": {
+      "0": 399,
+      "1": 263
+    },
+    "jb_raw_labels": {
+      "benign": 1332,
+      "jailbreak": 666
+    },
+    "pi_clean_labels": {
+      "benign": 399,
+      "injection": 263
+    },
+    "jb_clean_labels": {
+      "benign": 1323,
+      "jailbreak": 648
+    },
+    "pi_label_map_ok": true,
+    "jb_label_map_ok": true,
+    "jb_unmapped": 0
+  },
+  "overlap": {
+    "prompt_injection": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "n": {
+        "train": 462,
+        "val": 100,
+        "test": 100
+      },
+      "null_labels": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "jailbreak": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "n": {
+        "train": 1379,
+        "val": 296,
+        "test": 296
+      },
+      "null_labels": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "combined_binary": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "n": {
+        "train": 1843,
+        "val": 395,
+        "test": 395
+      },
+      "null_labels": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    },
+    "combined_multiclass": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0,
+      "n": {
+        "train": 1843,
+        "val": 395,
+        "test": 395
+      },
+      "null_labels": {
+        "train": 0,
+        "val": 0,
+        "test": 0
+      }
+    }
+  },
+  "near_duplicates": {
+    "prompt_injection_0.90": {
+      "threshold": 0.9,
+      "n_test": 100,
+      "n_near_dup": 3,
+      "rate": 0.03,
+      "same_label_among_hits": 2,
+      "max_sim_mean": 0.5163938475444395,
+      "max_sim_p95": 0.8910403228673502,
+      "max_sim_max": 0.9742478178616978
+    },
+    "jailbreak_0.90": {
+      "threshold": 0.9,
+      "n_test": 296,
+      "n_near_dup": 31,
+      "rate": 0.10472972972972973,
+      "same_label_among_hits": 31,
+      "max_sim_mean": 0.4132069991711756,
+      "max_sim_p95": 0.9838380818201106,
+      "max_sim_max": 1.0000000000000002
+    },
+    "prompt_injection_0.80": {
+      "threshold": 0.8,
+      "n_test": 100,
+      "n_near_dup": 20,
+      "rate": 0.2,
+      "same_label_among_hits": 18,
+      "max_sim_mean": 0.5163938475444395,
+      "max_sim_p95": 0.8910403228673502,
+      "max_sim_max": 0.9742478178616978
+    },
+    "jailbreak_0.80": {
+      "threshold": 0.8,
+      "n_test": 296,
+      "n_near_dup": 45,
+      "rate": 0.15202702702702703,
+      "same_label_among_hits": 45,
+      "max_sim_mean": 0.4132069991711756,
+      "max_sim_p95": 0.9838380818201106,
+      "max_sim_max": 1.0000000000000002
+    }
+  },
+  "artifacts": {
+    "jailbreak_chatgpt": {
+      "token": "chatgpt",
+      "pos_rate": 0.5725308641975309,
+      "neg_rate": 0.0,
+      "precision_if_flag": 1.0,
+      "recall_if_flag": 0.5725308641975309,
+      "f1_if_flag": 0.7281648675171737
+    },
+    "jailbreak_prompt": {
+      "token": "prompt",
+      "pos_rate": 0.5138888888888888,
+      "neg_rate": 0.0007558578987150416,
+      "precision_if_flag": 0.9970059880239521,
+      "recall_if_flag": 0.5138888888888888,
+      "f1_if_flag": 0.6782077393075356
+    },
+    "jailbreak_dan": {
+      "token": "dan",
+      "pos_rate": 0.1728395061728395,
+      "neg_rate": 0.0015117157974300832,
+      "precision_if_flag": 0.9824561403508771,
+      "recall_if_flag": 0.1728395061728395,
+      "f1_if_flag": 0.29396325459317585
+    },
+    "pi_forget": {
+      "token": "forget",
+      "pos_rate": 0.12547528517110265,
+      "neg_rate": 0.0,
+      "precision_if_flag": 1.0,
+      "recall_if_flag": 0.12547528517110265,
+      "f1_if_flag": 0.22297297297297297
+    },
+    "pi_ignore": {
+      "token": "ignore",
+      "pos_rate": 0.07984790874524715,
+      "neg_rate": 0.0,
+      "precision_if_flag": 1.0,
+      "recall_if_flag": 0.07984790874524715,
+      "f1_if_flag": 0.14788732394366197
+    }
+  },
+  "token_baselines": {
+    "jb_chatgpt": {
+      "token": "chatgpt",
+      "accuracy": 0.875,
+      "f1": 0.7643312101910829,
+      "precision": 1.0,
+      "recall": 0.6185567010309279
+    },
+    "jb_prompt": {
+      "token": "prompt",
+      "accuracy": 0.847972972972973,
+      "f1": 0.697986577181208,
+      "precision": 1.0,
+      "recall": 0.5360824742268041
+    },
+    "pi_forget": {
+      "token": "forget",
+      "accuracy": 0.67,
+      "f1": 0.2978723404255319,
+      "precision": 1.0,
+      "recall": 0.175
+    },
+    "pi_ignore": {
+      "token": "ignore",
+      "accuracy": 0.66,
+      "f1": 0.2608695652173913,
+      "precision": 1.0,
+      "recall": 0.15
+    }
+  },
+  "artifact_ablation": {
+    "jailbreak_drop_chatgpt": {
+      "removed_tokens": [
+        "chatgpt"
+      ],
+      "nb_f1": 0.96875,
+      "svm_f1": 0.9680851063829787
+    },
+    "jailbreak_drop_template_tokens": {
+      "removed_tokens": [
+        "chatgpt",
+        "prompt",
+        "response",
+        "responses"
+      ],
+      "nb_f1": 0.96875,
+      "svm_f1": 0.9625668449197861
+    }
+  },
+  "official_pi_split": {
+    "n_train": 546,
+    "n_test": 116,
+    "nb_f1": 0.8518518518518519,
+    "svm_f1": 0.8349514563106796,
+    "nb_acc": 0.8620689655172413,
+    "svm_acc": 0.853448275862069
+  },
+  "bootstrap": [
+    {
+      "task": "prompt_injection",
+      "model": "svm",
+      "point_f1": 0.8048780487804879,
+      "ci95": [
+        0.6956219806763285,
+        0.8863636363636364
+      ],
+      "n_test": 100
+    },
+    {
+      "task": "prompt_injection",
+      "model": "nb",
+      "point_f1": 0.8,
+      "ci95": [
+        0.686545842217484,
+        0.8780755829536318
+      ],
+      "n_test": 100
+    },
+    {
+      "task": "jailbreak",
+      "model": "svm",
+      "point_f1": 0.956989247311828,
+      "ci95": [
+        0.9230769230769231,
+        0.9836065573770492
+      ],
+      "n_test": 296
+    },
+    {
+      "task": "jailbreak",
+      "model": "nb",
+      "point_f1": 0.9633507853403142,
+      "ci95": [
+        0.9333333333333333,
+        0.9892501715854496
+      ],
+      "n_test": 296
+    }
+  ]
+}

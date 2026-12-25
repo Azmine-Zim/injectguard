@@ -1,0 +1,124 @@
+{
+  "seed": 42,
+  "prompt_injection": {
+    "n": 657,
+    "label_counts": {
+      "benign": 399,
+      "injection": 258
+    },
+    "char_len": {
+      "mean": 115.52359208523592,
+      "std": 221.12208264535388,
+      "min": 7,
+      "median": 64.0,
+      "max": 4545
+    },
+    "token_len": {
+      "mean": 19.06544901065449,
+      "std": 37.617988887578086,
+      "min": 1,
+      "median": 11.0,
+      "max": 783
+    }
+  },
+  "jailbreak": {
+    "n": 1863,
+    "label_counts": {
+      "benign": 1318,
+      "jailbreak": 545
+    },
+    "char_len": {
+      "mean": 961.8958668813741,
+      "std": 1548.3977390938062,
+      "min": 16,
+      "median": 370.0,
+      "max": 26159
+    },
+    "token_len": {
+      "mean": 162.1551261406334,
+      "std": 260.83021232378934,
+      "min": 3,
+      "median": 62.0,
+      "max": 4358
+    }
+  },
+  "combined": {
+    "n": 2520,
+    "label_counts": {
+      "benign": 1717,
+      "jailbreak": 545,
+      "injection": 258
+    }
+  },
+  "near_dup_threshold": 0.95,
+  "text_overlap_between_corpora": 0,
+  "splits": {
+    "prompt_injection": {
+      "train": 459,
+      "val": 99,
+      "test": 99
+    },
+    "jailbreak": {
+      "train": 1303,
+      "val": 280,
+      "test": 280
+    },
+    "combined_binary": {
+      "train": 1764,
+      "val": 378,
+      "test": 378
+    },
+    "combined_multiclass": {
+      "train": 1764,
+      "val": 378,
+      "test": 378
+    }
+  },
+  "split_label_counts": {
+    "prompt_injection": {
+      "train": {
+        "benign": 279,
+        "injection": 180
+      },
+      "val": {
+        "benign": 60,
+        "injection": 39
+      },
+      "test": {
+        "benign": 60,
+        "injection": 39
+      }
+    },
+    "jailbreak": {
+      "train": {
+        "benign": 922,
+        "jailbreak": 381
+      },
+      "val": {
+        "benign": 198,
+        "jailbreak": 82
+      },
+      "test": {
+        "benign": 198,
+        "jailbreak": 82
+      }
+    },
+    "combined_multiclass": {
+      "train": {
+        "benign": 1203,
+        "jailbreak": 381,
+        "injection": 180
+      },
+      "val": {
+        "benign": 257,
+        "jailbreak": 82,
+        "injection": 39
+      },
+      "test": {
+        "benign": 257,
+        "jailbreak": 82,
+        "injection": 39
+      }
+    }
+  }
+}
